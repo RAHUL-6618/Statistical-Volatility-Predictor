@@ -26,7 +26,7 @@ So in this project:
 
 ## Data
 
-Yahoo Finance daily OHLC, 2010 to Dec 2026. VIX pulled too as a benchmark.
+Yahoo Finance daily OHLC, 2010 to Dec 2026 (results in this README use data up to 11 Dec 2026). VIX pulled too as a benchmark.
 Test period is Jan 2018 onwards, around 2200 days. Includes COVID, 2022 rate hikes and the 2025 selloff.
 
 SPY returns have excess kurtosis of 12.2 and skew of -0.55. Ljung-Box on squared returns has p of 0, so vol clusters. That's why GARCH.
